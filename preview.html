@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Campaign Volume Breakout</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; color: #222; }
+    h1 { margin-bottom: .25rem; }
+    .sub { color: #555; margin-bottom: 1rem; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0 2rem; }
+    th, td { border: 1px solid #ddd; padding: .6rem .75rem; text-align: right; }
+    th:first-child, td:first-child { text-align: left; }
+    th { background: #f7f7f7; }
+    tr.total { font-weight: 700; background: #fafafa; }
+    ul { line-height: 1.5; }
+    .chip { display:inline-block; padding:.1rem .4rem; border-radius:999px; background:#eef5ff; color:#1d4ed8; font-size:.8rem; }
+  </style>
+</head>
+<body>
+  <h1>Campaign Volume Breakout <span class="chip">High vs Low</span></h1>
+  <p class="sub">Using Gross Ads (GA) as the volume lens.</p>
+
+  <h2>Snapshot Table</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Category</th><th>High Volume GA</th><th>Low Volume GA</th><th>Total GA</th><th>High Share</th><th>Low Share</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Health &amp; Wellness</td><td>18,165</td><td>9,257</td><td>27,422</td><td>66.2%</td><td>33.8%</td></tr>
+      <tr><td>Prescription Food &amp; Treats</td><td>30,180</td><td>1,269</td><td>31,449</td><td>96.0%</td><td>4.0%</td></tr>
+      <tr><td>Flea &amp; Tick</td><td>8,415</td><td>5,434</td><td>13,849</td><td>60.8%</td><td>39.2%</td></tr>
+      <tr><td>Over the Counter</td><td>2,796</td><td>2,669</td><td>5,465</td><td>51.2%</td><td>48.8%</td></tr>
+      <tr class="total"><td>Total</td><td>59,556</td><td>18,629</td><td>78,185</td><td>76.2%</td><td>23.8%</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Campaign Count Context</h2>
+  <table>
+    <thead>
+      <tr><th>Category</th><th># High-Volume Campaigns</th><th># Low-Volume Campaigns</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Health &amp; Wellness</td><td>5</td><td>26</td></tr>
+      <tr><td>Prescription Food &amp; Treats</td><td>9</td><td>7</td></tr>
+      <tr><td>Flea &amp; Tick</td><td>3</td><td>17</td></tr>
+      <tr><td>Over the Counter</td><td>1</td><td>5</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Key Takeaways</h2>
+  <ul>
+    <li><strong>Prescription Food &amp; Treats</strong> is highly concentrated in high-volume campaigns (96% high-volume GA).</li>
+    <li><strong>Health &amp; Wellness</strong> has a meaningful low-volume tail (34% of GA from low-volume campaigns).</li>
+    <li><strong>Flea &amp; Tick</strong> is fairly balanced with a notable low-volume contribution (39%).</li>
+    <li><strong>Over the Counter</strong> is nearly split (51% high vs 49% low), indicating a fragmented portfolio.</li>
+  </ul>
+</body>
+</html>
